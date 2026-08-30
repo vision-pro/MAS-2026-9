@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حملة ماس للمستهلك</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;700;800&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+:root {
+  --paper:#F4FAF6; --surface:#FFFFFF; --surface-2:#EBF6EF;
+  --ink:#0E3A31; --ink-2:#2E5C4E; --muted:#65877A; --line:#D8E9DE; --line-2:#C2DDCD;
+  --brand:#0DA585; --deep:#0B5F50; --gold:#B08430;
+  --shadow:0 1px 2px rgba(14,58,49,.04), 0 12px 34px rgba(14,58,49,.06);
+  --r:16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper:#061B16; --surface:#0C2821; --surface-2:#113127;
+    --ink:#EAF8F0; --ink-2:#C0DECF; --muted:#8FB4A5; --line:#1A4033; --line-2:#265544;
+    --brand:#2ACCA6; --deep:#7FE9C4; --gold:#E0B45E;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 38px rgba(0,0,0,.3);
+  }
+}
+:root[data-theme="dark"] {
+  --paper:#061B16; --surface:#0C2821; --surface-2:#113127;
+  --ink:#EAF8F0; --ink-2:#C0DECF; --muted:#8FB4A5; --line:#1A4033; --line-2:#265544;
+  --brand:#2ACCA6; --deep:#7FE9C4; --gold:#E0B45E;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 14px 38px rgba(0,0,0,.3);
+}
+
+body { direction:rtl; margin:0; background:var(--paper); color:var(--ink);
+  font:400 16px/1.95 "Tajawal",system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+.wrap { max-width:940px; margin:0 auto; padding:0 24px 110px; }
+h1,h2,h3,h4 { font-family:"Alexandria","Tajawal",sans-serif; letter-spacing:-.045em;
+  text-wrap:balance; margin:0; }
+:focus-visible { outline:2px solid var(--brand); outline-offset:3px; border-radius:6px; }
+
+.mast { padding:56px 0 44px; }
+.lockup { display:flex; align-items:center; gap:13px; margin-bottom:30px; }
+.lockup img { width:46px; height:46px; object-fit:contain; padding:6px; border-radius:13px;
+  background:#fff; box-shadow:var(--shadow); }
+.lockup b { font-family:"Alexandria",sans-serif; font-size:15px; display:block; letter-spacing:-.05em; }
+.lockup span { font-size:12px; color:var(--muted); }
+.addr { display:grid; grid-template-columns:1fr 1fr; gap:1px; margin-bottom:36px;
+  background:var(--line); border:1px solid var(--line); border-radius:var(--r); overflow:hidden; }
+.addr > div { background:var(--surface); padding:16px 20px; }
+.addr span { display:block; font:700 10px "Alexandria",sans-serif; color:var(--brand);
+  letter-spacing:.07em; margin-bottom:6px; }
+.addr b { display:block; font:800 17px "Alexandria",sans-serif; letter-spacing:-.04em; }
+.addr i { font-style:normal; font-size:13px; color:var(--muted); }
+h1 { font-size:clamp(34px,6vw,62px); font-weight:800; line-height:1.02; }
+h1 em { font-style:normal; color:var(--brand); }
+.lede { max-width:60ch; margin:26px 0 0; color:var(--ink-2); font-size:18px; line-height:1.9; }
+
+.sizes { display:grid; gap:10px; margin-top:40px; }
+.sz { display:grid; grid-template-columns:12px 148px auto 1fr auto; gap:14px; align-items:center;
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:16px 20px; box-shadow:var(--shadow); }
+.sz .dot { width:12px; height:12px; border-radius:50%; background:var(--c); }
+.sz b { font:800 17px "Alexandria",sans-serif; }
+.sz .own { font:700 10px "Alexandria",sans-serif; color:#fff; background:var(--c);
+  padding:3px 10px; border-radius:999px; }
+.sz i { font-style:normal; font-size:14px; color:var(--ink-2); }
+.sz em { font-style:normal; font:700 11.5px "Alexandria",sans-serif; color:var(--muted);
+  white-space:nowrap; }
+
+section { padding-top:66px; }
+.label { display:flex; align-items:center; gap:10px; color:var(--brand);
+  font:700 11.5px/1 "Alexandria",sans-serif; letter-spacing:.08em; }
+.label::before { content:""; width:28px; height:1px; background:currentColor; }
+h2 { font-size:clamp(26px,3.6vw,38px); font-weight:800; margin:14px 0 0; }
+.intro { max-width:60ch; margin:14px 0 30px; color:var(--muted); font-size:15.5px; }
+
+.acts { display:grid; gap:14px; }
+.act { background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:24px 26px; box-shadow:var(--shadow); }
+.act-head { display:flex; align-items:center; gap:14px; padding-bottom:14px; margin-bottom:15px;
+  border-bottom:1px solid var(--line); }
+.num { width:32px; height:32px; display:grid; place-items:center; border-radius:50%;
+  background:var(--surface-2); color:var(--brand); font:800 14px "Alexandria",sans-serif; }
+.act-head h3 { font-size:21px; font-weight:800; }
+.what { margin:0 0 14px; font-size:15.5px; line-height:1.9; }
+.why { margin:0 0 13px; padding:14px 17px; background:var(--surface-2); border-radius:11px;
+  font-size:14.5px; line-height:1.9; color:var(--ink-2); }
+.why i { display:block; font-style:normal; font:700 10.5px "Alexandria",sans-serif;
+  color:var(--brand); letter-spacing:.06em; margin-bottom:5px; }
+.incl { margin:0; font-size:13px; color:var(--muted); }
+
+.tvc-hero { background:linear-gradient(140deg,#0DA585,#0B5F50); border-radius:20px;
+  padding:34px; color:#fff; }
+.tvc-hero h3 { font-size:clamp(24px,3.4vw,34px); font-weight:800; line-height:1.15; }
+.tvc-hero p { margin:14px 0 0; max-width:56ch; font-size:16px; line-height:1.9;
+  color:rgba(255,255,255,.9); }
+.tvc-hero .tag { display:inline-block; margin-top:20px; padding:9px 18px; border-radius:999px;
+  background:rgba(255,255,255,.16); font:700 13px "Alexandria",sans-serif; }
+.whys { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+.wy { background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:19px 21px; box-shadow:var(--shadow); }
+.wy h4 { font-size:15.5px; font-weight:800; margin-bottom:8px; color:var(--brand); }
+.wy p { margin:0; font-size:14.5px; line-height:1.9; color:var(--ink-2); }
+.tvc-box { background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:22px 26px; box-shadow:var(--shadow); margin-top:12px; }
+.tvc-box h4 { font-size:16px; font-weight:800; margin-bottom:14px; }
+.tvc-box ul { margin:0; padding-inline-start:20px; columns:2; column-gap:30px; }
+.tvc-box li { font-size:14.5px; line-height:2; color:var(--ink-2); break-inside:avoid; }
+
+/* بنية الكلفة */
+.costnote { padding:18px 22px; border-radius:var(--r); background:var(--surface-2);
+  border:1px dashed var(--line-2); margin-bottom:16px; font-size:15px; line-height:1.9;
+  color:var(--ink-2); }
+.costnote b { font-family:"Alexandria",sans-serif; color:var(--ink); }
+.costs { display:grid; gap:14px; }
+.cbox { background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:24px 26px; box-shadow:var(--shadow); border-top:4px solid var(--k); }
+.cbox h4 { font-size:19px; font-weight:800; }
+.cbox > p { margin:6px 0 16px; font-size:14px; color:var(--muted); }
+.ci { display:grid; grid-template-columns:270px 1fr; gap:6px 16px; padding:11px 0;
+  border-bottom:1px solid var(--line); }
+.ci:last-child { border-bottom:0; padding-bottom:0; }
+.ci b { font:700 15px "Alexandria",sans-serif; }
+.ci span { font-size:14px; color:var(--ink-2); }
+.c-once { --k:var(--brand); }
+.c-on { --k:var(--gold); }
+.c-mas { --k:var(--deep); }
+
+.flavors { display:grid; gap:1px; background:var(--line); border:1px solid var(--line);
+  border-radius:var(--r); overflow:hidden; }
+.fl { display:grid; grid-template-columns:18px 165px 190px 1fr; gap:14px; align-items:center;
+  background:var(--surface); padding:14px 20px; }
+.fl .sw { width:18px; height:18px; border-radius:6px; background:var(--c);
+  border:1px solid var(--line-2); }
+.fl b { font:700 15px "Alexandria",sans-serif; }
+.fl i { font-style:normal; font:700 13px "Alexandria",sans-serif;
+  color:color-mix(in srgb,var(--c),var(--ink) 32%); }
+.fl em { font-style:normal; font-size:13.5px; color:var(--muted); }
+
+.contents, .phases { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+.ct, .ph { background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:22px; box-shadow:var(--shadow); }
+.ct b { display:block; font:800 42px/1 "Alexandria",sans-serif; color:var(--brand);
+  letter-spacing:-.06em; }
+.ct h4 { margin:10px 0 8px; font-size:15px; font-weight:700; }
+.ct p, .ph p { margin:0; font-size:13.5px; line-height:1.85; color:var(--ink-2); }
+.ct p { color:var(--muted); font-size:13px; }
+.pw { font:700 11.5px "Alexandria",sans-serif; color:var(--brand); }
+.ph h4 { margin:9px 0 10px; font-size:16px; font-weight:800; }
+
+.kpis { display:grid; grid-template-columns:repeat(5,1fr); gap:1px; background:var(--line);
+  border:1px solid var(--line); border-radius:var(--r); overflow:hidden; }
+.kp { background:var(--surface); padding:20px 16px; }
+.kp b { display:block; font:800 25px/1 "Alexandria",sans-serif; color:var(--brand);
+  letter-spacing:-.05em; direction:ltr; unicode-bidi:isolate; }
+.kp h4 { margin:10px 0 6px; font-size:13px; font-weight:700; }
+.kp p { margin:0; font-size:11.5px; line-height:1.7; color:var(--muted); }
+
+.nexts { display:grid; gap:10px; }
+.nx { display:grid; grid-template-columns:38px 1fr; gap:16px; align-items:start;
+  background:var(--surface); border:1px solid var(--line); border-radius:var(--r);
+  padding:17px 20px; box-shadow:var(--shadow); }
+.nn { width:38px; height:38px; display:grid; place-items:center; border-radius:50%;
+  background:var(--surface-2); color:var(--brand); font:800 15px "Alexandria",sans-serif; }
+.nx h4 { font-size:16px; font-weight:800; margin-bottom:5px; }
+.nx p { margin:0; font-size:14px; line-height:1.85; color:var(--ink-2); }
+.sign { display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:22px;
+  padding:26px; background:var(--surface); border:1px solid var(--line); border-radius:var(--r); }
+.sign > div { display:grid; gap:34px; }
+.sign b { font:700 13px "Alexandria",sans-serif; color:var(--muted); }
+.sign hr { width:100%; border:0; border-top:1px solid var(--line-2); margin:0; }
+
+.notes { background:var(--surface-2); border:1px solid var(--line-2); border-radius:var(--r);
+  padding:24px 28px; }
+.notes h3 { font-size:16px; font-weight:800; margin-bottom:13px; }
+.notes ol { margin:0; padding-inline-start:20px; }
+.notes li { font-size:14px; line-height:1.95; color:var(--ink-2); margin-bottom:7px; }
+
+.foot { margin-top:60px; padding-top:22px; border-top:1px solid var(--line);
+  display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap;
+  font-size:12.5px; color:var(--muted); }
+.foot b { font-family:"Alexandria",sans-serif; color:var(--ink-2); }
+
+@media (max-width:820px) {
+  body { font-size:15px; }
+  .sz { grid-template-columns:12px 1fr auto; }
+  .sz i, .sz em { grid-column:2/-1; }
+  .whys, .contents, .phases, .addr, .sign { grid-template-columns:1fr; }
+  .tvc-box ul { columns:1; }
+  .kpis { grid-template-columns:repeat(2,1fr); }
+  .fl, .ci { grid-template-columns:1fr; gap:3px; }
+  .fl i, .fl em { grid-column:1; }
+}
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+<header class="mast">
+  <div class="lockup"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAJMAAACgCAYAAAAIC14WAAAhvElEQVR42u1deXAUZfp+umd6cgCJEDlUIBwLrIAoiFEDhAgIC4RDIKC4FOsi7tZ67Lpqua61K1tbWqy7te5W4ZalRojchFwzuSEnCTlIQgiQQE6OcISQhIQc093T078/rM4vIXN093T3DDDvn8n3Tc98/Xzv+XzvR/A8z8MrDiU7OxvTp0/H6NGjvYvhQEjvEjiX7777DufPn/cuhBdMrklTUxOys7NRWFjoXQwvmFyTY8eOoa2tDSdPnoTVavUuiBdM8oTneRiNRvj4+KC6uhrXrl3zLooXTPKkvr4epaWl8PHxQWtrK06dOuVdFC+Y5Elqairu3LkDkiTB8zxycnK8i+IFk3ThOA7JycnQ6/UAAL1ej5KSEvT29noXxwsmaVJVVYUzZ86Aoqg+MF26dAkXLlzwLo4XTNIkOTkZXV1dIAgCAEAQBLq7u1FQUOBdHC+YxAvDMEhNTe3TSn2LRZLIy8vzLpAXTOKloqICVVVVff6SIBRFobKyEi0tLd5F8oJJnJhMJpjN5j4TJ4hOp0NzczNOnz7tXSQvmJxLT08PMjIyBpk4QSwWC3Jzc70L5QWTcykpKUFdXZ1dMOn1epw8eRIsy3oXywsmx5KYmOgQKBRFoba2Fo2Njd7F8oLJvnR0dCArK8uuVhJSBJ2dnV4WgRdMjiU/Px9XrlwZFMXZApTXb/KCyamJ4zjO6Ti9Xo/y8nJ0dnZ6F81TwcTzvNvMR0tLC06cOAGDweB0rE6nQ1NTE86ePetFkKeCqa6uDv/5z3/gDlp6dnY2rl+/Dp1O53QsQRCgaRonTpzwIshTwXTw4EGUl5fj7t27mj/baDRKGq/T6ZCfnw/veQwPBFNbWxtiYmJw9+5d3LhxQ9NnNzU1obCwUJSJ658iqKqqQlNTkxdFngamuLg4XLp0CTRN49KlS5o++9ixY2hpaQFJil8OkiS97EtPBFNvby+io6NBURQsFgtqa2s1dfpNJpMkIPWf62VfehiYjh07hrNnz4KiKBAEgZqaGs2eXV9fj1OnTjlMVDpKEZSUlMBsNnuR5Alg4jgO33///QDHtr6+XjPHNi0trY/nLQdMXvalB4GpuLh4gPNLkiSampo0ieg4jkNSUpLTjLejFIEnsS8ZhkF+fv7DC6aoqCjQNN3HHRIc25s3b6r+7Ht53nJEp9N5DPuypqYGn376KXp6eh4+MF24cAHp6enw8fEZECV1d3drEtHdy/OWI3q9HmfOnPEI9mVKSgqKi4vdpp3cCqY9e/ago6NjkL9isVhUd8Lt8bzlaCZPYF/SNA2TyQSCIHDkyJGHC0zXr19HXFzcAK3U3xe5ePGiqs+vqKhAdXW1bH/pXvC7m0VQXFyMqqoqDBkyBNnZ2bh69erDA6aDBw/ixo0bNmthOp0ODQ0NqkZ0JpMJvb29Lpm4/qausLAQFovFbWCKjY0Fy7LQ6XRoaWmByWR6OMDU2dmJAwcO2C1fqB3ROeN5SxWKolBTU4OGhga3AKm1tRXHjx/vW0+dTtcHrgceTImJiaitrbVrYnQ6HVpbW1Wr0TnjectJEXR2dqKoqMgtYDp+/Diampr6tLxwJEvrUo/mYGIYBnv27HFI9RDyN2pFdEajUfFd6y72Jc/ziI2NHWCuBYqM1o645mDKyspCeXm50wq9WjU6MTxvuX5TWVmZ5uzLuro6FBYWDvo9BoMB6enpmqYsSK13UVRUlKgObGrV6AoKCnD58mVForh7TXNTUxPOnTunKZiMRqPNcpBOp8O1a9eQlpb2YIKprKwMeXl5NtMBtl6OGjU6sTxvOWaOpmlNs+E0TcNoNNrVsiRJ4siRI5q1T9QUTFFRUaLDcTUiupaWFuTl5UkiwUnVTlqyL0tLS3H+/Hm7WtZgMKC0tFQzrrpmYKqrq0NKSooordQ/olOyRpeTkyOa5y03RaAl+/Lo0aNgGMbu5iQIAl1dXTh69OiDBaa9e/eira1NNNVDjYguMTFR3cXUkH3Z1taGY8eOOdWyBoMBSUlJmgQGmoCppaUFMTExorWSIBzHKRbRCTxvpaM4W0GGFimCrKwsXL161amW1ev1aGxsRGZm5oMBpsOHD4v64bZEqRrd8ePH0dLSopqJ6//yiouLVWdfSjFdPM9rknNSHUzd3d3Yt2+fLI2gVI1O6Octh00pB0xqsy/r6+tx8uRJ0YGEwWBAfn6+6tx61Vc3OTkZ1dXVssCkVEQn9PNW28T19/XUZF+aTCa0t7eL3hwkSeLOnTuIj4+/f8FksVjwww8/yNYIOp0Ot2/fdjmiS0tLk7T4SqQI1Mo3MQyDxMREyUlXiqKQkJCgautpVVf3xIkTsk9+KBXRucrzlmvq1Op9WVZWhnPnzkleU4qicOHCBVU1pqpg+v7772GxWFziDLka0VVXV7vM85ajmW7evKkK+zI2NnYAZ16qpTh8+PD9B6bKykpkZWVJTgfYEldqdErwvOWaeKVNXXt7u0s8LB8fH2RlZamWVFUNTD/88AO6u7tdfomu1OgEnreWJq6/qTt58qSi7Mvs7GxRzcgcOeK3bt1SjYWpCpguX77cd7WWy1/QhYjuzJkzqKqq0tTE9QeT0uzLo0ePupwm0ev1qrEwVQHT/v37JTeCUCOiU5LnLWcTKMm+bGxsREFBgctFaoqicObMGZSWlno+mNra2nDo0CHFKvNyI7qenh6kp6e7RSv1/+5KlVZMJpOk2qaj76QWC1NxMAmtcZT0U+SwLk+dOoW6ujq3+Ev9TYoS7EuWZWXlluyJwMK8ffu254LJbDYjOjpa8Rcoh3Up8LzdYeL6m2gl2Jfl5eWorKxUTMsK30tpFqaiYEpPT+9rjaP0S5ES0XV2diIzM9OtJq6/SXG192VcXJzs3JIjny4mJkZRFqZiYOI4DlFRUao5s01NTejq6hI1Pj8/XxWet9yNcOLECdlR2J07d5CWlqb4xjAYDCgpKVGUs64YmIqKiiT3hZQa0Yk9R2c0GlXhecuNnqqqqmTfPJ6Tk6PKxlCDhakYmKKiohxSSLWK6G7fvo3c3FzVeN5ytKor7EslckuOtJOSLExFwFRdXY2MjAxVX6DYiE5tnrcckdv78vLly4rklhxFmw0NDcjOzvYcMNlrjeOOiE5tnrfclyan92VSUhJu376t6rryPK9Y8dflb3n9+nXEx8crUjpxNaK7du2aJAailmBqbGyUxL60WCxISEhQPYgQWJh1dXXuB5Oj1jhaR3Ry+nlrlSLo6emR1NHt9OnTmlBnSJJEe3u7IixMl1a9o6MD+/fv10QTkCTpsEbnSj9vraSsrEz02Li4OM3qigIL09VDEC6tfHx8vGYlC2e9LhsaGlxidWoh8+bNEzWus7MTaWlpmplriqJQXV3tMgtTNphomkZ0dLSmUZOjiE5rnrcU4TgOY8eOxZo1a0SNz8nJQWNjo6ZJVyVYmLJXPjMzExUVFZo6u/YiOnfwvKVuvJUrV2LkyJGixsfGxmp+W5TAwpSbXJUNJqvViqioKM1/MEmSqK+vH/R3d/C8pYTeQ4YMwWuvvSZq/JUrV0Rfoqj02jY3NyMpKUlbMJWWlrrlBwvV7ntZlykpKbh7965bGQL2hGEYPP/883jmmWdEjU9JSXFbRCqwMOVSjWV946ioKJjNZs1fnq2IjmVZpKSkeKzjzfM8Nm/eLAocFosF8fHxbjPXFEWhoqJCUtTpEphqa2uRmpqqepLSUUR3+fLlvr9VVFSgqqrKI/0li8WCiRMnYtmyZaLGV1ZWoqKiwm0bgyAImM1m2Y64ZDDt3bvXrVETy7IDnHB38rzFmLg1a9bgkUceETX+6NGjbv8tBoMBqampuHXrlrpgam1ttXurgJa7R+iM0tvbq2g/b6XNW0BAADZt2iRqfHt7O5KSktz+W4RemFLvLJYMpsTERFy5csWtFfn+Ed2pU6cc9hN3RaxWKywWi2wmIk3TmD9/Pp588klR49PT0z2K0Hfw4EHJx6FEg4lhGOzfv9/t1A4homMYBiaTSRWeN8uy8PPzw4QJExAQEACz2Sw5DUIQBF5//XVR381qteLgwYMeY6oFR1xqRlw0mAoKCtzqHPbXTO3t7Th79ixycnIU/z5CKJ+Wlobc3FxkZWXh/fffB8/zogHFsiymTp2KxYsXi3a8i4uLPYbtQBAEWJbFjz/+qA6Y9u7d6/bTHgKYGIbBjz/+iKamJkXNAs/z8PX1xT/+8Q9Mnz4dQ4cORXBwMHbs2IH33nsPNE2LBtP69esxZMgQUeMPHTqkyFF6JcXHxwfHjx+XRE0RBab6+npkZma61fG+1ywcPXpUcZ43wzAICQnBU089Neh/v/vd7/D44487fabVasWIESMQGRkpOqhJSkrymLW91wIcOHBAWTAdOXJEkdOkSvs1Su9kq9WKdevW2fzcoKAgLFy4EAzDOAXkSy+9hEmTJol6ZnJystuDGkdpgtjYWLS3tysDpq6uLsTFxXkce1FpIHEchzFjxjhMMEZERDjdUDqdDq+//rroZx46dMhjOVgCQ1Rsvc7przh27Jhq4bcniaBRxowZY3fMvHnzMG7cOLu1K5ZlMWPGDCxYsEDUM8vKylBaWupxG/XezSH4yy6Bied5HDhwQHN2gLt24YYNGxyOGT58OMLCwuwuLMuy2LhxI3x9fUU988CBA26pcUpNE5SXl6OwsNA1MFVVVaGgoMDjnEM1/K8pU6aIYkJGRETY9G+sVitGjx6NV155RdQzb968idTUVI/WSoI7IUTPLoEpJibGY6kdSoNp5cqV8Pf3dzo2NDQU48ePH2TqaJrG0qVLMXbsWFHPTEhI0OQghpJpAmeNy+yCqbOzE0aj0eN3jhK5paFDh2Lt2rWixgcGBmLhwoUDTB3P8zAYDNi8ebNo/+zw4cP3BZCENEFraytiYmLkgSkzMxMNDQ0PheM9Z84czJgxQ/ScVatWDVgXlmUxe/ZsPP/886LmFxQUKNoiRyvfKTY21uFRM7tgOnz48EPheAu5JSla4oUXXsCECRP6TB3HcXj11VdFg2Pfvn0eUU2QCqaamhqHF/rYBFNtba2qZ9w9CUijRo3C8uXLJc0bNmwYwsPDwbIsOI7DE088gVWrVoma29DQ4FHVBKkugaPo3iaYEhMTbd77+qAJTdMIDw/H448/LnluREQE9Ho9aJrGihUrMGrUKFHzYmJi0Nrael+urcFgQEFBgd2eD6StBU5MTLyv7Llc0el0WL9+vay5ISEhmDBhgiTHW+iHdL9qfJIk0dHRgbi4OHFgKikpQXV19QPveFssFkyePFl0tvpeGTp0KBYsWIDZs2dj9uzZouZkZGTc99UEiqJgNBptXugzCExxcXGqNe3ytChuxYoVGDp0qOzPiIiIwBtvvCHKZPE8j3379t3360ZRFC5evIiTJ08O+t+ALdLe3q56Y1GBButOn0E4GLlu3TqXPic8PFx0xFtRUaFZux+r1QqCIFRTCMKRrHvJfwPeaF5enkt3czh7gTRNIyAgAMOGDQNN04p2epUiLMvimWeesclbkrpLxYJj3759qhPgrFZr3xobDAbRZD45jnh2djZaW1vtgykxMVG13JLVasUHH3yAnJwc5OTk4NNPP4Ver3cLoDiOk5xbckVu3rypOgGO4zj4+Pjg888/R25uLtLS0rBp0yan/Cu5gcu1a9cG3VrVp4Kam5tRUFCgiokzm82IjIzEX/7yl76/ffTRR3jsscfw+9//XlWVbAvUI0eOxIoVKzQDb1xcHG7cuAE/Pz/VzDZBEPjvf//bF52OHTsW33zzDfz9/fHDDz+IZjJIeWZycvKAwjbZ38TdvHlT8d0q1K22b98+6H+//OUvsXXrVtVv2r7X8Q4LCxNdkFViIx04cEDVCM5sNuPNN98clOYgCAI7duzAz372M0WvKhNMfGFh4QBT1wemlJQU1fyTuXPn4tlnn7X5/48//hjjx4/XrG83QRBOeUtKSnZ2Ns6fP69aUGOxWBAcHIw//vGPNv8fGBiI1157TXFzp9PpcP36dZSUlAwE0+3bt1FUVKTKDxbqVvZ25ujRo/GrX/1KFdtua+EnTZokO7ckRyvv2bNHVb+QYRhs3brVYe+ndevWYcSIEYp/D47jBtTqSOCnRKUa3BqhY9rKlSsdjouMjERQUJDqzjjDMFi+fDkCAgI0AdPZs2eRl5enmuNttVoRFBTkVNNOmjQJYWFhim9YvV6PwsLCvqiRBICsrCxVXqTQMe3RRx91OC44OBhz585V5XbG/lrC39/f5dySFNm7d6+q9wMLLsSECROcjn311VcVz+0JBw6Es3Wk2WxGcXGx4g6i8PLEdkybN2+eqn4Ty7J4+umn8fTTT2uWDlDqallHmv/FF18UNTY8PBxTpkxR1BEX7l8R+jmRNTU1il82KJgUKR3TZsyYoWrEw3Ec1q5dq1ldLCYmRvVrN/R6vWhS35AhQ7B69WpVfFPBCSfLy8tVyczyPI/XXntNtGp97LHH4Ovrq0rSVPAtnPluSkl3dzf279+valmK53n4+PhIos9s2LABgYGBiq6xXq/H+fPnwbIsyMrKSsVfoBCu/uIXvxA9x9/fHxRFqQImhmEwf/58BAcHawKm9PR0XLhwQXUaj06nk5SMnDZtGkJDQxXVTjqdDlevXsX169dB1tXVKa6VGIbB6tWrMXz4cHiCaJlb4jgOu3fvhicKQRCim4+JFeGW9Lq6OpA3btxQ1MvneR7Dhg3Dq6++KmleT0+PKrxoi8WCCRMmIDw8XJMXVlRUhKKiIk3YARzHSS7mLlmyZAB/Xang5uLFiyCVvtqLYRi8+OKLkk57CNGP0vfQCj902bJlCAwM1ARMUVFRqvwOW1qGpmnRt4MKEhgYiFWrVinuiNfV1YHs7u5W3DHcvHmz5MWsrq5WPM8k9FsSQ83t6elxOTUhXOKo1WEBi8Ui6doxQSIjIzF06FDF/FOCIHDlyhWQFotFsV0kUGGXLl0qyzwonVRjWRZPPfWUKFrtN998I+o8vSPZvXs3Ojs7NSP+kSSJ4uJiyfNmzpyJkJAQxbQTQRC4deuWslfRMwyDV155BcOGDZM0r7m5GaWlpYpHPxaLBWvXrnX6ucIJ271798p+VlNTE+Lj4zU9LEBRFEpLS9Hc3CwZhJs2bVJMM5Ek+dNpJqWSalarFYGBgdi4caPkuZmZmYrXBoXcUkREhNOxFRUVqKurQ3p6uqhLpW3Jvn37VKHwOAvLb968iePHj0ueu2zZMowbN06xqgNN0yD9/f0VQSjDMFiwYAGmTZsm2a9JSEhQ3DQwDIPQ0FBMnDjR6djExESwLIvW1lbs379f8rOEee44wkQQBOLj4yW/w6CgICxfvlwRai9BEOA4DqRSjhhJkqI7pvWXhoYG1egvYnJL3d3dfY3pDQYDDh8+jLa2NknPOXTokNt6eFMUheLiYll37G7cuBF+fn7KmbuRI0e6zBgQWhW/9NJLkuempqYqfn2GkIFftGiR07GFhYWor6+HXq+HXq/HpUuX7B4ytCUdHR3YvXu32w6tCv6KnBsF5syZg2effdblKJrneej1epDjx49XBEzr1q0T3aq4/0s3mUyK72iWZbF06VJRd5YkJCQMSODp9XpER0fbPGRoS44ePYqamhq3HqzU6/UwmUySozOdTofIyEiX/SahLRE5depUl9Sc0KpYTrni3Llzil86KBRAxeSW2trakJ2dPcDXoSgKZ8+eRVpamtP5ZrMZe/bscfsJXYqicP78eZSXl0ueu3LlSlEtqZ2t+aOPPgpy5syZLi0GwzAIDw/H5MmTJc81Go2KMxaEJqX2OOf9JScnB01NTTYjsO+++85pySEtLQ1nz551e18GIRsuxTwLMnr0aCxdutSlnJPVakVwcDDI6dOn45FHHpFt6uQ63r29vUhNTVUttyQmskpISLD5d4PBgOLiYuTk5DgE7TfffANPEYqikJGRgY6ODslzN23aBIPB4JKFmjFjBshx48Zh0qRJsgp/LMti+vTpCAsLkzy3pKQENTU1ioLJarVi+PDhonolXbt2zW4PKoIgYLFY8L///c/uJouPj0dRUZHH9FkSgofc3FzJc0NCQjBr1ixZjrhwlO3pp58Gqdfr8fzzz8sGU2RkpKwDfvHx8YrX4oQisxiTm5GR4fAuXB8fH+Tm5trUTs3Nzfjiiy88riclz/OIjY2VpdU2bNggCwNWqxVjxozBzJkzfyqnLFq0SLKGEE7GyiHoq9kgQ4zjzfM8EhMTHaYjCIKA1WrF3//+9wG3Qt69exfvvvsuGhsbPa41jsFgQH5+Pq5evSp57po1azBq1CjJ7g7LspgzZw6CgoJ+AtNzzz2HiRMnSkImTdNYsmQJxo8fL/mL5+bm4urVq4q+DI7jMG7cOCxZssTp2JqaGlG1QIPBgIqKCrzyyivYvXs39u3bh/Xr1yMjI0Px49ZK5ZxaWlqQmpoqee4TTzyBxYsXy8qIC3RoEvipcdWKFStEe/Q8z4OiKNEd02yZOKXpuQzD4OWXX8aIESOcjk1JSYFYHpfBYEB1dTX+8Ic/4O2330ZpaalH96PU6XRISEiQFeo7OixrL9gZP358X3KY7P9Bw4YNE6XmWJbFrFmzEBoaKvkLO3J8XfEVDAaDKBNnsViQnJwsadEoioKvry98fX09vj0jRVE4ffo0zp8/L3luaGgoZsyYIdqXZRgGGzZs6NvAZP/QbunSpaLUHMdxiIyMlAWIjIyMn7gvCpdPpk+fjueee87p2MrKSo/IDamZc+rq6kJiYqLkub6+vli3bp0oMHEch9GjR+ONN974fzPbf8A777wDZywC4UPEdvS/12lXgyHAsixWr14tyvwYjUb09PQ80G0WKYpCcnIyenp6JM9du3atqKP6NE3jrbfeGuAzD3irc+fORWRkpMO6FMMwWLZsmax2x7W1tSgrK1PUxFmtVjzyyCNYvXq107E9PT1IS0t74DsJCw3gi4qKJM+dOHGi00saaZrGM888g9/+9rcDA4B7B/7pT3+yedGM4Jv4+PjIdryTkpLQ0dGhePnkhRdewJQpU5yOLSkpQW1t7UPRltpiscjKOQn+sz3rYbVa4efnh507dw5qAELaChG/+OKLvon3vrjZs2eL8k1svfSkpCRVehrYuwr1XhFIcA+DGAwGZGVloaWlRfLchQsXYurUqYPWSuhL+uc//9nmdWqkvQTW+++/D7PZPMB/4jgOmzZtkrWzhQhDSa0gXDXx8ssvOx17584d1TsJu/I7lG7aITTjkkPp9ff3x9q1aweBqbe3F9u2bcPbb79tO89l7wM/+eQTvPnmm+jt7QXP85LvCLGlFXp7exU1cQzDYMmSJU5b9gDqdhJ21ecLCgpCUFCQ4rk3giAQFxcn63PXr18/gADQ3d2NjRs3YufOnXZNIOkI2f/85z/x9ttvg6Zp9PT0YPny5aLvCOkvXV1dSE9PVzy3RFGU6OsqEhISPO6WKqvViiFDhsBoNOKrr75S3AQLlN76+nrJc6dOnYrQ0FD09vaip6cHr7/+Onbt2uUwYnYYo+v1euzcuRP//ve/MW7cONG9lu6VkydPKn53ncViwZNPPinqjrcbN27gxIkTHmfiaJrGmjVrMG3aNDz55JOik8ZihSRJtLe3w2QyyZovtDf88MMPsWvXLqfdgkUlfLZt24b8/HzMnTtX1pe6lxqrVBQXEREhqkZ2/PhxNDc3e1SV32q1YujQodi2bVtf4BMcHKy476TX62E0GmVpvRUrVqCsrAyfffaZqI0oOns4cuRIWf7O7du3B1FjlXgRAQEBohKnYhgC7hCGYbBo0SLMmjWrL/qaN2+eKqbu3Llzsii9AETVOiWDSa5kZWUp3kGNZVmEhISIOqPX0NCAkpISjzJxwmmOX//61wP+HhERAR8fH0V9O4IgYDabER8fr/rvUh1MavwIq9WK9evXi9KUKSkpih+lUmIzzJkzZ1ALaVcYj85yTunp6ejs7Lx/wXTp0iUUFhYqauIE3pKYrnQ8zyMjI8PjGJEcx2HLli2DtKXBYMC2bdtU8ZsaGxtlUXo9BkxpaWloa2tTVCvQNI3NmzeLyi0RBIEXXnjBbbdH2YtCJ06caLeWuG7dOsydO1fxG5l4npd1esUjwMRxHIxGo+K+0uTJk/HWW2+JnrNlyxY8+uijHgMogQNk74Con58f/vrXv4KiKEW/s8FgQF5eHq5du3b/gamqqgqnT59WzPEVnNIdO3Y4vNrhXhk/fjyWLVum2t1rUn29ESNGOC2Uh4eH45133hF9qlhszqmlpUXWMXK3g8lkMinWnZ/nefT29uLdd9+VxaPasmWLy+fClDLRy5YtE3V65uOPP8bq1atlcZLsiU6nw5EjR1S7p0YVMJnNZphMJkW0kgCkrVu3DrivToqEhIQo0qDB1d/h6+s7KB1gT3x9ffH1119j8eLFUKpVpNDPSUmAqg4mnU6HyZMnw2w2u2T3WZYFy7J477338NVXX8kux+j1emzevFmza8js+UqhoaEICQkRPWf48OGIjo7Gpk2b0Nvb63I/gO7ubsyfP1+1i4hUARNFUfj666/xzjvvgKIoyc1HLRYLenp6MHbsWHz77bf4/PPPXdZyq1atQnBwsOJlHbFCEAS2b98uObINDAzEd999h507dyIwMFDyWnIc18f8eOONN/Dll1+qlnMjeJUdicrKSkRHRyM9PR1NTU2wWq3Q6XTQ6XR9/pRAceE4DiRJYty4cdi4cSO2b9+OMWPGKPZd/va3v+Ff//oX/P39NddKzz77LFJSUlzKudXX12PXrl0wmUy4desWCIKATqcDSZI215IgCIwaNQqLFy/G1q1bRV/a47FgEqS1tRUFBQXIysrCmTNncOvWrb5+2X5+fhg1ahRmzpyJhQsXIiwsDEFBQYp/h8bGRrz00kvo7u7WNCNO0zS+//57xW5JuHr1KjIzM5GXl4eLFy+ira2tby19fX0xevRo/PznP0dYWBgWLFiAJ554Qhvty7shxOE4Dh0dHQPAFBAQoMmJkQ8++ADffvutZtqJYRjMnj0bqampqhzeZBgGnZ2d6O3tBUmS8Pf3R0BAgFuy/m4BkzuloaEBixcvRldXlybaiWEY7NmzB2vWrHng15bEQyaTJk3C9u3bNbmx3Gw2IywsTLOrydwtD51mAn5qarp8+XJUV1er1m5ZCDQSExNFsUG9muk+lcDAQHz55Zfw9fVVLfckZOwfFiA9tGACgPnz52PHjh2wWCyKF4G7u7uxdu1afPjhhw/Vmj60YAKA3/zmN/jkk0/AMIwiGkrIMi9dutTpSQ4vmB5A+fjjj/Hll1/CYDC4xCywWCygaRpbtmxBdHS0qB7kXgf8AZXCwkJ89tlnKC4uBkEQMBgMovJeFosFDMMgODgYH330EbZu3frQrqEXTP2EpmkkJCTgxx9/REVFRV+mXChXEAQBnudhtVrBcRwoisLEiROxfv16bN26VdHSjxdMD4hwHIfy8nJkZWXh1KlTuHz5Mjo6OsDzPPz8/PD4449j1qxZCA8Px7x58zS7stXT5f8AZxyKvxmPFY0AAAAASUVORK5CYII=" alt="شعار ماس">
+    <span><b>مــاس</b><span>حملة المستهلك النهائي · إعداد شركة رؤية</span></span></div>
+  <div class="addr">
+    <div><span>إلى</span><b>حجي أحمد السلامي</b><i>شركة ماس</i></div>
+    <div><span>من</span><b>شركة رؤية للإنتاج الفني</b><i>عرض حملة المستهلك النهائي</i></div>
+  </div>
+  <h1>حجم العبوة<br>هو <em>الجمهور.</em></h1>
+  <p class="lede">قبل أي فكرة إبداعية، فيه قرار واحد يحكم الحملة كلها: على أي عبوة نشتغل.
+    سطل الخمسة كيلو للمقاهي والجملة — وهذا شغل عطاء بخطتها المنفصلة. والعيّنة الصغيرة
+    ما تُباع أصلاً، هي أداة تجربة. يبقى <b>الـ250 غرام</b>: العبوة اللي يشتريها شخص
+    لبيته ويعيد شراءها. وهذا الشخص بالغ مستقر بين اثنين وعشرين وخمسة وثلاثين — وكل قرار
+    بالخطة مبني على هذا التعريف.</p>
+  <div class="sizes"><div class="sz" style="--c:#B26A00"><span class="dot"></span><b>سطل 5 كيلو</b><span class="own">عطاء</span><i>المقاهي والجملة والمكاتب</i><em>خطة منفصلة تماماً</em></div><div class="sz" style="--c:#0DA585"><span class="dot"></span><b>عيّنة 10–15 غم</b><span class="own">ماس</span><i>التجربة الأولى — ما تُباع</i><em>من معمل ماس</em></div><div class="sz" style="--c:#0B5F50"><span class="dot"></span><b>250 غرام</b><span class="own">ماس</span><i>الشاري المتكرر لبيته</i><em>هدف الحملة كلها</em></div></div>
+</header>
+
+<section>
+  <div class="label">شنو راح نسوي</div>
+  <h2>أربع فعاليات</h2>
+  <p class="intro">كل فعالية مكتوبة بثلاث جمل: شنو هي، ليش تشتغل، وشنو يدخل بيها.</p>
+  <div class="acts"><article class="act">
+   <div class="act-head"><span class="num">1</span><h3>بطولات كيم بلاي</h3></div>
+   <p class="what">ثلاث جولات بيس داخل كيم، 64 مشاركاً بكل جولة، برسم دخول رمزي. القرعة الكبرى على PlayStation 5 ببثّ مباشر.</p>
+   <p class="why"><i>ليش تشتغل</i>البطولة مو الهدف — هي السبب اللي يخلّي 500 شخص يعطونا أعمارهم وأرقامهم وتفضيلات نكهاتهم بإرادتهم. والرسم الرمزي يرفع نسبة الحضور الفعلي: اللي يدفع يجي، واللي يسجّل مجاناً ينسحب.</p>
+   <p class="incl">كيم بلاي يوفّر الأجهزة والشاشات ويشغّل البطولة.</p>
+ </article><article class="act">
+   <div class="act-head"><span class="num">2</span><h3>البوث ومحطة النكهات</h3></div>
+   <p class="what">بوثان متنقلان، وبكل واحد اثنتا عشرة جرة زجاج فيها النكهات غير مشتعلة. الزائر يشمّ ويخمّن ويصوّت على جدار مغناطيسي.</p>
+   <p class="why"><i>ليش تشتغل</i>لا تدخين بالبوث إطلاقاً — الشمّ وحده يعطي ردّة الفعل اللي نريدها بالفيديوهات، ويشتغل بأي مكان بلا قيود. وبنفس الوقت يجمع بيانات تفضيل حقيقية مو استبيان ورقي.</p>
+   <p class="incl">البوث أصل يُبنى مرة وحدة ويُستعمل بكل الجولات.</p>
+ </article><article class="act">
+   <div class="act-head"><span class="num">3</span><h3>البرنامج التحليلي</h3></div>
+   <p class="what">رعاية برنامج تحليلي محلي على السوشيال يغطّي الفرق الشعبية، بديكور وخلفية تصوير تحمل هوية ماس، ومسابقات موسمية.</p>
+   <p class="why"><i>ليش تشتغل</i>أكفأ بند وصول بالحملة: مبلغ شهري صغير مقابل حضور متكرر أمام جمهور مطابق تماماً للشريحة — ذكور بالغون، جلسات مشاهدة، حضور مقاهي. أدقّ من أي استهداف مدفوع.</p>
+   <p class="incl">كل مسابقة تُدرَس على حدة قبل الالتزام بها.</p>
+ </article><article class="act">
+   <div class="act-head"><span class="num">4</span><h3>المؤثرون</h3></div>
+   <p class="what">عشرة صنّاع محتوى ميكرو، يُدعون لحضور الجولة كمشاركين أو معلّقين — محتوى تجربة مو إعلان مباشر.</p>
+   <p class="why"><i>ليش تشتغل</i>عشرة صغار أقوى من واحد كبير: الكلفة أقل، والثقة أعلى، والمخاطرة موزّعة. وتيك توك أولاً — أربعون مليون مستخدم بالعراق، اثنان وستون بالمئة منهم ذكور.</p>
+   <p class="incl">أجر كل مؤثر يُتَّفق عليه على حدة حسب حجمه.</p>
+ </article></div>
+</section>
+
+<section>
+  <div class="label">المقترح الأهم</div>
+  <h2>إعلانان TVC للسوشيال ميديا</h2>
+  <div class="tvc-hero">
+    <h3>الشي الوحيد بالحملة<br>اللي يبقى بعدها.</h3>
+    <p>البوث ينطوي. البطولة تنتهي. العيّنات تخلص. منشور المؤثر ينزل بالتايم لاين ويختفي
+      خلال يومين. الإعلان ينزل على إنستغرام وتيك توك وفيسبوك، ويُعاد نشره واستخدامه سنة
+      كاملة — وهو المكان الوحيد اللي تقدر فيه العلامة تقول من هي، مو بس شنو تبيع.</p>
+    <span class="tag">إعلانان بالسنة · الكلفة تُحدَّد حسب الفكرة وموقع التصوير</span>
+  </div>
+  <div class="whys"><article class="wy"><h4>كل شي ثاني بالحملة مؤقّت</h4><p>البوث ينطوي بعد أيام، والبطولة تنتهي، والعيّنات تخلص، ومنشور المؤثر ينزل بالتايم لاين ويختفي. الإعلان ينزل على إنستغرام وتيك توك وفيسبوك ويُعاد نشره واستخدامه طول السنة — وهو الشي الوحيد بالحملة اللي يبقى بعد ما تنتهي.</p></article><article class="wy"><h4>المظلة الإبداعية بلا بيت</h4><p>«ماكو طبيعي… غير ماس» فكرة تحتاج حركة وصوت وزمن حتى تُحسّ. التصميم الثابت يقدر يقولها، بس ما يقدر يخلّيك تصدّقها. الإعلان هو المكان الوحيد اللي تعيش بيه.</p></article><article class="wy"><h4>إعلانان يطعمون الحملة شهوراً</h4><p>من إعلانين تطلع أكثر من عشرين قطعة: نسخ قصيرة، نسخ بمقاسات مختلفة، ستيلز، فريمات ستوري، لقطات خام. الريلات الشهرية تتغذّى من مادة التصوير لأشهر بدل ما نصوّر من جديد كل شهر.</p></article><article class="wy"><h4>التصوير بدفعة واحدة يوفّر</h4><p>الطاقم والموقع والمعدات والإضاءة والديكور تُدفَع مرة واحدة لإعلانين بدل مرتين. ولهذا نصوّرهما بنفس البلوك الإنتاجي.</p></article><article class="wy"><h4>عضوي مو مدفوع — فالجودة هي الوصول</h4><p>الخطة كلها وصول عضوي بلا ترويج مدفوع. يعني ما نقدر نشتري مشاهدات — الناس لازم تحب تشوف وتحب تشارك. وهذا ما يصير بمحتوى عادي، يصير بإنتاج يستاهل المشاركة.</p></article><article class="wy"><h4>الموقع أمام المنافس</h4><p>الفاخر مؤسسية بوكيل حصري مسجّل ببغداد منذ 2020. القيمة الإنتاجية هي اللي تخلّي ماس تُقرأ كنِدّ، مو كعلامة محلية.</p></article></div>
+  <div class="tvc-box"><h4>شنو تستلمون</h4><ul><li>نسخة عمودية 9:16 لكل إعلان — الأساس</li><li>إعلانان رئيسيان 30–45 ثانية</li><li>أربع نسخ قصيرة 15 ثانية</li><li>نسخ مربعة 1:1 وأفقية 16:9</li><li>أكثر من عشرين صورة ستيل</li><li>مكتبة لقطات خام تُستعمل سنة</li><li>حقوق الاستخدام كاملة لماس</li></ul></div>
+</section>
+
+<section>
+  <div class="label">الكلفة</div>
+  <h2>شنو يُدفَع مرة، وشنو يستمر</h2>
+  <div class="costnote">
+    <b>الأسعار تقريبية وتُناقَش شفهياً.</b> هذي الوثيقة تبيّن <b>بنية</b> الكلفة —
+    أي بند يُدفَع مرة واحدة ويبقى أصلاً، وأي بند يتكرر، وأي بند تجهّزه ماس بنفسها.
+    الأرقام تُثبَّت بجلسة واحدة وتُلحَق بملحق منفصل.
+  </div>
+  <div class="costs">
+    <div class="cbox c-once">
+      <h4>يُدفَع مرة واحدة</h4>
+      <p>استثمار يبقى ويُستعمل بكل الجولات والمواسم الجاية.</p>
+      <div class="ci"><b>بناء البوثين المتنقلين وديكورهما</b><span>أصل يبقى ويُستعمل بكل الجولات والمواسم</span></div><div class="ci"><b>محطة اكتشاف النكهات</b><span>جرات زجاج وحوامل — تُبنى مرة وحدة</span></div><div class="ci"><b>ديكور ومطبوعات البرنامج التحليلي</b><span>خلفية تصوير وستاندات تظهر بكل حلقة</span></div><div class="ci"><b>منصة التسجيل وقاعدة البيانات</b><span>إعداد النموذج والأرقام والتخزين الآمن</span></div><div class="ci"><b>إنتاج إعلانَي TVC</b><span>الكلفة تُحدَّد حسب الفكرة وموقع التصوير</span></div>
+    </div>
+    <div class="cbox c-on">
+      <h4>مستمر</h4>
+      <p>يتكرر شهرياً أو مع كل جولة، حسب مدة التعاقد.</p>
+      <div class="ci"><b>رعاية البرنامج التحليلي</b><span>مبلغ شهري ثابت</span></div><div class="ci"><b>تشغيل البطولات والجوائز</b><span>مع كل جولة — ويُخصَم منها رسم الدخول المحصَّل</span></div><div class="ci"><b>طاقم البوث</b><span>أجر يومي × أيام التشغيل</span></div><div class="ci"><b>أجور المؤثرين</b><span>يُتَّفق عليها لكل مؤثر على حدة</span></div><div class="ci"><b>إنتاج المحتوى الشهري</b><span>16 قطعة كل شهر — 4 فيديو و6 بوست و6 فوتوغراف</span></div><div class="ci"><b>مطبوعات نقطة البيع</b><span>ستاندات رف ومواد تُجدَّد دورياً</span></div>
+    </div>
+    <div class="cbox c-mas">
+      <h4>من معمل ماس — بلا كلفة على الحملة</h4>
+      <p>تُجهَّز من الشركة مباشرة، وما تدخل بحساب الميزانية إطلاقاً.</p>
+      <div class="ci"><b>عيّنات 10–15 غرام</b><span>من معمل ماس — بلا كلفة على الحملة</span></div><div class="ci"><b>باقات 250 غرام للجوائز والمؤثرين</b><span>من معمل ماس — بلا كلفة على الحملة</span></div><div class="ci"><b>عبوات النكهات الست للتصوير</b><span>تُسلَّم قبل أسبوع من بدء التصوير</span></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="label">نكهات الشهر الأول</div>
+  <h2>ست نكهات، ست شرائح</h2>
+  <p class="intro">كل نكهة إلها جمهورها وزاويتها وصورتها البطلة. الست صور الفوتوغرافية
+    الشهرية هي بالضبط هذي — صورة لكل نكهة.</p>
+  <div class="flavors"><div class="fl" style="--c:#CF5368"><span class="sw"></span><b>لاڤ</b><i>العشاق والمتزوجون</i><em>الجلسة الثنائية، مو الجماعية</em></div><div class="fl" style="--c:#B62035"><span class="sw"></span><b>رمان</b><i>الأجواء المرحة</i><em>نكهة الجلسة اللي فيها ضحك</em></div><div class="fl" style="--c:#6B4229"><span class="sw"></span><b>نستلة</b><i>الذوق الرفيع والشتاء</i><em>معجنات مطوّرة تفتح باب الموسم</em></div><div class="fl" style="--c:#BCD629"><span class="sw"></span><b>علك نعناع إسباني</b><i>الفرح والأجواء الإسبانية</i><em>برودة بمزاج متوسطي</em></div><div class="fl" style="--c:#84C0F5"><span class="sw"></span><b>علك إسباني</b><i>توأم الإسباني</i><em>نفس العالم، برودة أنعم</em></div><div class="fl" style="--c:#B8E840"><span class="sw"></span><b>ليمون ونعناع</b><i>بوّابة الدخول</i><em>الأوسع قبولاً — أول ما يُعرَض</em></div></div>
+</section>
+
+<section>
+  <div class="label">المحتوى الشهري</div>
+  <h2>ست عشرة قطعة كل شهر</h2>
+  <div class="contents"><div class="ct"><b>4</b><h4>فيديو</h4><p>ريل الشمّ الأعمى · ملخّص الجولة · نكهة الشهر · إعلان القرعة</p></div><div class="ct"><b>6</b><h4>بوست تصميم</h4><p>نكهة الشهر · إعلان الجولة · تفاعل · نتيجة التصويت · القرعة · مشاركات الجمهور</p></div><div class="ct"><b>6</b><h4>فوتوغراف</h4><p>صورة بطلة لكل نكهة من الست — بنفس الإضاءة حتى تُقرأ كعائلة على الشبكة</p></div></div>
+</section>
+
+<section>
+  <div class="label">التوقيت</div>
+  <h2>اثنا عشر أسبوعاً</h2>
+  <p class="intro">الأسبوع الأول = أسبوع افتتاح كيم، فالجدول ينطبق على أي موعد افتتاح.</p>
+  <div class="phases"><article class="ph"><span class="pw">الأسبوع 1–4</span><h4>الإحماء والجولة الأولى</h4><p>الحسابات تسخن بصور النكهات، البوث يفتح داخل كيم، الجولة الأولى تنطلق، وتصوير الإعلانين يبدأ.</p></article><article class="ph"><span class="pw">الأسبوع 5–8</span><h4>التوسّع والتكرار</h4><p>البوث ينتقل لموقعين جديدين، الجولة الثانية، المؤثرون يتفعّلون، وأول إعلان ينزل.</p></article><article class="ph"><span class="pw">الأسبوع 9–12</span><h4>النهائي والقرعة</h4><p>الجولة الثالثة والتصفيات، القرعة الكبرى ببثّ مباشر، الإعلان الثاني، وتقرير الـ500 مشارك.</p></article></div>
+</section>
+
+<section>
+  <div class="label">القياس</div>
+  <h2>خمسة مؤشرات</h2>
+  <div class="kpis"><div class="kp"><b>500+</b><h4>مشارك موثّق</h4><p>اسم وعمر وهاتف وتفضيل نكهة — الأصل الدائم</p></div><div class="kp"><b>1,500</b><h4>عيّنة موزّعة</h4><p>التعيين يوصل أبعد من مشاركي البطولة</p></div><div class="kp"><b>≥ 18%</b><h4>تحويل للـ250 غم</h4><p>يُقاس بكود خصم يُسلَّم مع العيّنة</p></div><div class="kp"><b>+25%</b><h4>نقاط بيع بالنجف</h4><p>مقارنة بشهر ما قبل الحملة</p></div><div class="kp"><b>سنة</b><h4>عمر الإعلانين</h4><p>يُعاد نشرهما على حساباتكم طول السنة</p></div></div>
+</section>
+
+<section>
+  <div class="label">بعد الاعتماد</div>
+  <h2>خمس خطوات للانطلاق</h2>
+  <div class="nexts"><article class="nx"><span class="nn">1</span><div><h4>اعتماد الخطة ونطاق العمل</h4><p>الاتفاق على الفعاليات الأربع، والإعلانين، ومدة التعاقد.</p></div></article><article class="nx"><span class="nn">2</span><div><h4>تثبيت الأسعار شفهياً</h4><p>كل بند يُناقَش ويُتَّفق عليه بجلسة واحدة، ويُثبَّت بملحق منفصل.</p></div></article><article class="nx"><span class="nn">3</span><div><h4>تحديد موعد افتتاح كيم</h4><p>الجدول كله نسبي — يتثبّت بيوم واحد بمجرد معرفة الموعد.</p></div></article><article class="nx"><span class="nn">4</span><div><h4>تجهيز العيّنات وعبوات التصوير</h4><p>من معمل ماس: العيّنات، باقات الجوائز، وعبوات النكهات الست.</p></div></article><article class="nx"><span class="nn">5</span><div><h4>الانطلاق</h4><p>تصوير الإعلانين + إحماء الحسابات + بناء البوث — بالتوازي خلال الأسبوعين الأولين.</p></div></article></div>
+  <div class="sign">
+    <div><b>الاعتماد — شركة ماس</b><hr><b>التاريخ</b><hr></div>
+    <div><b>التنفيذ — شركة رؤية</b><hr><b>التاريخ</b><hr></div>
+  </div>
+</section>
+
+<section>
+  <div class="label">ملاحظات</div>
+  <h2>خمس قواعد تشغيل</h2>
+  <div class="notes"><h3>تُطبَّق على كل نقطة تماس بلا استثناء</h3><ol><li>السن القانوني 18 — تحقق هوية إلزامي بكل نقطة تماس بلا استثناء.</li><li>لا بوث ولا مادة على بُعد أقل من 100 متر من مدرسة أو مركز شبابي.</li><li>لا ادّعاءات صحية بأي مادة، ولا ربط بمناسبات دينية.</li><li>المسابقات ما تُعتمَد إلا بدراسة جدوى لكل واحدة على حدة.</li><li>قانون مكافحة التدخين 19/2012 يقيّد الترويج — كل مادة تُراجَع قبل النشر.</li></ol></div>
+</section>
+
+<footer class="foot">
+  <span><b>شركة رؤية للإنتاج الفني</b> — حملة ماس 250 غرام</span>
+  <span>للتواصل: 07760076003</span>
+</footer>
+</div>
+
+</body>
+</html>
